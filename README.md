@@ -102,7 +102,7 @@ To build a strong foundation in TypeScript and apply these concepts in real-worl
 
 ## 📌 Author
 
-**Your Name**
+Jnanaraj DH 
 
 ---
 
